@@ -1,0 +1,14 @@
+{
+  "app": {
+    "title": "CatchUp News"
+  },
+  "sources": {
+    "title": "Fuentes de Noticias"
+  },
+  "articles": {
+    "title": "Titulares principales"
+  },
+  "article": {
+    "read_more": "Leer más"
+  }
+}
